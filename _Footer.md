@@ -1,1 +1,0 @@
-A direita contem explicações de códigos
